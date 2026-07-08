@@ -358,3 +358,6 @@ examples/*.png
 examples/*.jpg
 examples/*.jpeg
 
+ipynb_checkpoints/
+__pycache__/
+*.pyc
